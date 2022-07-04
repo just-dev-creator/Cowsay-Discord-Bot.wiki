@@ -1,1 +1,0 @@
-This page describes the relationship between you, the user of the Discord application "Cowsay" (the "User") and the creator and operator of the application, just-dev-creator (the "Creator"). 
