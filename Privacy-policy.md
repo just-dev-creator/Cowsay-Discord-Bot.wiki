@@ -9,6 +9,7 @@ Wir verwenden jedoch einen Cloud Platform as a service-Betreiber, um die Verfüg
 - Ihren Benutzernamen bzw. Ihre Discord-UserID
 - Den Inhalt Ihrer Nachricht
 - Den Zeitpunkt des Absendens Ihrer Nachricht
+
 Weitere Informationen, wie Heroku ihre Daten verarbeitet, finden Sie in der Datenschutzerklärung von Salesforce, dem Besitzer von Heroku: https://www.salesforce.com/company/privacy/.
 Wir verarbeiten Ihre Daten, weil Sie durch das Schreiben von Nachrichten auf einem Server, der unsere Applikation einsetzt, diesen Datenschutzbestimmungen zustimmen (Art. 7 GDPR). Um die Verarbeitung Ihrer Daten durch uns zu stoppen, unterlassen Sie das Schreiben von Nachrichten auf Servern, die unsere Applikation einsetzen. 
 Da wir keine Daten von Ihnen persistent abspeichern, bieten wir keine Möglichkeit, eine  Auskunft über die gespeicherten Daten oder eine Löschung dieser Daten anzufordern. 
@@ -24,6 +25,7 @@ However, we do use a cloud platform as a service operator to ensure the availabi
 - Your user name or your Discord user ID.
 - The content of your message
 - The time at which your message was sent
+
 For more information on how Heroku processes your data, please see the privacy policy of Salesforce, the owner of Heroku: https://www.salesforce.com/company/privacy/.
 We process your data because by posting messages on a server that uses our app, you agree to this privacy policy (Art. 7 GDPR). To stop us processing your data, refrain from writing messages on servers that use our app. 
 As we do not persistently store any of your data, we do not offer the possibility to request information about the stored data or to request deletion of this data. 
