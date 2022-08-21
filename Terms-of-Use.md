@@ -21,7 +21,7 @@ This page describes the relationship between you, the user of the Discord applic
 1. The creator offers you the possibility to execute commands via his application. He does not charge any fee for this. He guarantees neither the availability nor the existence of the application. 
 2. The user cannot assert any legal claims against the creator on the basis of availability.  
 3. the user is aware that he/she can be held liable for messages that he/she sends via the commands of the application. The user follows the Discord rules for the creation of messages and posts as well as the respective server rules - just as with the messages that he himself composes on a Discord server. 
-4. If a Discord server operator or any other natural or legal person, institution or authority asserts claims against the creator due to a message commissioned by the user with the help of a command, the creator will assume full legal responsibility. 
+4. If a Discord server operator or any other natural or legal person, institution or authority asserts claims against the creator due to a message commissioned by the user with the help of a command, the user will assume full legal responsibility. 
 5. The mandatory laws of the country in which the user has his or her habitual domicile (i.e. those provisions of the law of that country which are not of this state from which no deviation can be made by agreement). In all other respects 
 the law of the Federal Republic of Germany shall apply. Any disputes arising out of or in connection with these Terms of Use shall be subject to the jurisdiction of the courts of Uelzen, Germany.
 6. The German version of these terms of use shall take precedence over the English version. The English version is merely a non-binding translation.
